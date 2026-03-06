@@ -1,0 +1,31 @@
+import { NextResponse } from "next/server";
+
+export async function POST(request: Request) {
+  try {
+    const body = await request.json();
+
+    const { name, email, subject, message } = body;
+
+    // Basic server-side validation
+    if (!name || !email || !subject || !message) {
+      return NextResponse.json(
+        { error: "All required fields must be provided" },
+        { status: 400 }
+      );
+    }
+
+    // TODO: Integrate with email service (Resend, SendGrid, etc.)
+    // For now, just log and return success
+    console.log("Contact form submission:", { name, email, subject, message });
+
+    return NextResponse.json(
+      { success: true, message: "Message received successfully" },
+      { status: 200 }
+    );
+  } catch {
+    return NextResponse.json(
+      { error: "Failed to process submission" },
+      { status: 500 }
+    );
+  }
+}
