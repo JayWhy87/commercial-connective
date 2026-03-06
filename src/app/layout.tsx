@@ -23,6 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://commercialconnective.com.au"),
   title: {
     default: "Commercial Connective | Property Tools & Advisory",
     template: "%s | Commercial Connective",
@@ -44,6 +45,10 @@ export const metadata: Metadata = {
       "Free commercial property calculators and advisory tools for Australian landlords, tenants, and investors.",
     type: "website",
     locale: "en_AU",
+    siteName: "Commercial Connective",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
 };
 
