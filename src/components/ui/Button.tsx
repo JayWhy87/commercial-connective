@@ -25,7 +25,7 @@ const variantStyles: Record<ButtonVariant, string> = {
   secondary:
     "border-2 border-electric-teal text-electric-teal font-semibold hover:bg-electric-teal hover:text-midnight",
   ghost:
-    "text-clean-white hover:text-electric-teal hover:bg-clean-white/5",
+    "text-midnight hover:text-electric-teal hover:bg-midnight/5",
 };
 
 const sizeStyles: Record<ButtonSize, string> = {

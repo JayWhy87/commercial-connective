@@ -76,7 +76,7 @@ export function InvestmentCalculator() {
           tooltip="Total annual rent received from the property"
         />
 
-        <div className="border-t border-steel pt-5 mt-5">
+        <div className="border-t border-gray-200 pt-5 mt-5">
           <p className="text-sm text-slate-grey mb-4">
             Optional fields for net yield calculation:
           </p>

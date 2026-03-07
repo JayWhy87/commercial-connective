@@ -24,13 +24,13 @@ export function CalculatorLayout({ title, description, children }: CalculatorLay
           <p className="mt-3 text-slate-grey">{description}</p>
         </div>
 
-        <div className="bg-deep-navy border border-steel rounded-[--radius-card] p-6 sm:p-8">
+        <div className="bg-white border border-gray-200 rounded-[--radius-card] p-6 sm:p-8 shadow-sm">
           {children}
         </div>
 
-        <div className="mt-6 p-4 border border-steel/50 rounded-[--radius-card] bg-deep-navy/50">
+        <div className="mt-6 p-4 border border-gray-200 rounded-[--radius-card] bg-white shadow-sm">
           <p className="text-slate-grey text-xs leading-relaxed">
-            <strong className="text-clean-white">Disclaimer:</strong> This calculator provides estimates only and should not be relied upon as financial or legal advice. Results are based on the inputs you provide and standard calculation methods. Always consult a qualified professional for specific property decisions.
+            <strong className="text-midnight">Disclaimer:</strong> This calculator provides estimates only and should not be relied upon as financial or legal advice. Results are based on the inputs you provide and standard calculation methods. Always consult a qualified professional for specific property decisions.
           </p>
         </div>
       </div>

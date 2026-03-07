@@ -14,7 +14,7 @@ export function LeadMagnetCTA() {
   };
 
   return (
-    <SectionWrapper className="relative overflow-hidden">
+    <SectionWrapper bg="deep-navy" className="dark-section relative overflow-hidden">
       {/* Background accent */}
       <div className="absolute inset-0 bg-gradient-to-r from-electric-teal/5 via-electric-teal/10 to-blazing-amber/5" />
 
@@ -26,9 +26,9 @@ export function LeadMagnetCTA() {
               Free Download
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-bold">
+          <h2 className="text-3xl sm:text-4xl font-bold text-clean-white">
             Get Our Free{" "}
-            <span className="text-electric-teal">Commercial Lease Toolkit</span>
+            <span className="teal-underline">Commercial Lease Toolkit</span>
           </h2>
           <p className="mt-4 text-slate-grey max-w-lg">
             Templates, checklists, and calculators to help you manage your
@@ -39,7 +39,7 @@ export function LeadMagnetCTA() {
         {/* Form */}
         <div className="flex-shrink-0 w-full lg:w-auto">
           {submitted ? (
-            <div className="bg-deep-navy border border-emerald/30 rounded-[--radius-card] p-6 text-center">
+            <div className="bg-midnight border border-emerald/30 rounded-[--radius-card] p-6 text-center">
               <div className="w-12 h-12 bg-emerald/10 rounded-full flex items-center justify-center mx-auto mb-3">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" strokeWidth="2">
                   <polyline points="20 6 9 17 4 12" />

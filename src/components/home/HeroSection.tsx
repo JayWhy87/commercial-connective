@@ -30,9 +30,10 @@ export function HeroSection() {
             </span>
           </div>
 
-          <h1 className="font-[family-name:var(--font-heading)] text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-[1.1] tracking-tight">
-            Commercial Property Tools.{" "}
-            <span className="text-electric-teal">Built for Results.</span>
+          <h1 className="font-[family-name:var(--font-heading)] text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-[1.1] tracking-tight text-clean-white">
+            Commercial Property Tools.
+            <br />
+            <span className="teal-underline">Built for Results.</span>
           </h1>
 
           <p className="mt-6 text-lg sm:text-xl text-slate-grey max-w-2xl leading-relaxed">

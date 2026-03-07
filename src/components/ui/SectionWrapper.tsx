@@ -9,11 +9,11 @@ export function SectionWrapper({
   children,
   className = "",
   id,
-  bg = "midnight",
+  bg = "ghost-white",
 }: SectionWrapperProps) {
   const bgStyles = {
-    midnight: "bg-midnight",
-    "deep-navy": "bg-deep-navy",
+    midnight: "bg-midnight text-clean-white",
+    "deep-navy": "bg-deep-navy text-clean-white",
     "ghost-white": "bg-ghost-white text-midnight",
   };
 

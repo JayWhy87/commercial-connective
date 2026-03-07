@@ -48,10 +48,10 @@ const features = [
 
 export function FeatureGrid() {
   return (
-    <SectionWrapper bg="deep-navy">
+    <SectionWrapper bg="ghost-white">
       <div className="text-center mb-12">
-        <h2 className="text-3xl sm:text-4xl font-bold">
-          What We <span className="text-electric-teal">Offer</span>
+        <h2 className="text-3xl sm:text-4xl font-bold text-midnight">
+          What We <span className="teal-underline">Offer</span>
         </h2>
         <p className="mt-4 text-slate-grey max-w-2xl mx-auto">
           Everything you need to navigate commercial property with confidence.

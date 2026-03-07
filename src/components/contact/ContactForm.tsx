@@ -90,7 +90,7 @@ export function ContactForm() {
 
   if (submitted) {
     return (
-      <div className="bg-deep-navy border border-emerald/30 rounded-[--radius-card] p-8 text-center">
+      <div className="bg-white border border-emerald/30 rounded-[--radius-card] p-8 text-center shadow-sm">
         <div className="w-16 h-16 bg-emerald/10 rounded-full flex items-center justify-center mx-auto mb-4">
           <svg
             width="32"
@@ -153,7 +153,7 @@ export function ContactForm() {
       <div className="flex flex-col gap-1.5">
         <label
           htmlFor="message"
-          className="text-sm font-medium text-clean-white"
+          className="text-sm font-medium text-midnight"
         >
           Message
         </label>
@@ -165,7 +165,7 @@ export function ContactForm() {
           value={formData.message}
           onChange={handleChange}
           required
-          className={`bg-ghost-white text-midnight border border-steel rounded-[--radius-card] px-4 py-3 font-[family-name:var(--font-body)] text-base transition-colors focus:outline-none focus:ring-2 focus:ring-electric-teal focus:border-transparent resize-y placeholder:text-slate-grey ${
+          className={`bg-ghost-white text-midnight border border-gray-300 rounded-[--radius-card] px-4 py-3 font-[family-name:var(--font-body)] text-base transition-colors focus:outline-none focus:ring-2 focus:ring-electric-teal focus:border-transparent resize-y placeholder:text-slate-grey ${
             errors.message ? "border-crimson ring-1 ring-crimson" : ""
           }`}
         />

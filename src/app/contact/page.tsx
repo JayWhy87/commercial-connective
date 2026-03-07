@@ -14,7 +14,7 @@ export default function ContactPage() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
           <h1 className="text-4xl sm:text-5xl font-bold">
-            Get in <span className="text-electric-teal">Touch</span>
+            Get in <span className="teal-underline">Touch</span>
           </h1>
           <p className="mt-4 text-slate-grey max-w-xl mx-auto">
             Have a question about our tools, need advisory help, or just want to
@@ -30,7 +30,7 @@ export default function ContactPage() {
 
           {/* Contact info */}
           <div className="lg:col-span-2 space-y-8">
-            <div className="bg-deep-navy border border-steel rounded-[--radius-card] p-6">
+            <div className="bg-white border border-gray-200 rounded-[--radius-card] p-6 shadow-sm">
               <h3 className="font-semibold text-lg mb-4">Contact Info</h3>
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
@@ -77,7 +77,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="bg-deep-navy border border-steel rounded-[--radius-card] p-6">
+            <div className="bg-white border border-gray-200 rounded-[--radius-card] p-6 shadow-sm">
               <h3 className="font-semibold text-lg mb-2">Response Time</h3>
               <p className="text-slate-grey text-sm">
                 We typically respond within 1-2 business days. For urgent

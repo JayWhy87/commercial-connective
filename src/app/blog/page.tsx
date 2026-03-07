@@ -17,7 +17,7 @@ export default function BlogPage() {
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
           <h1 className="text-4xl sm:text-5xl font-bold">
-            <span className="text-electric-teal">Blog</span>
+            <span className="teal-underline">Blog</span>
           </h1>
           <p className="mt-4 text-slate-grey max-w-xl mx-auto">
             Insights, guides, and practical advice for Australian commercial

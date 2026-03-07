@@ -16,7 +16,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
       <div className="flex flex-col gap-1.5">
         <label
           htmlFor={inputId}
-          className="text-sm font-medium text-clean-white flex items-center gap-1.5"
+          className="text-sm font-medium text-midnight flex items-center gap-1.5"
         >
           {label}
           {tooltip && (
@@ -42,7 +42,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
         <input
           ref={ref}
           id={inputId}
-          className={`bg-ghost-white text-midnight border border-steel rounded-[--radius-card] px-4 py-3 font-[family-name:var(--font-body)] text-base transition-colors focus:outline-none focus:ring-2 focus:ring-electric-teal focus:border-transparent placeholder:text-slate-grey ${
+          className={`bg-ghost-white text-midnight border border-gray-300 rounded-[--radius-card] px-4 py-3 font-[family-name:var(--font-body)] text-base transition-colors focus:outline-none focus:ring-2 focus:ring-electric-teal focus:border-transparent placeholder:text-slate-grey ${
             error ? "border-crimson ring-1 ring-crimson" : ""
           } ${className}`}
           {...props}

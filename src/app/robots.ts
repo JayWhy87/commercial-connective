@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/", "/logo-picker/"],
+      disallow: ["/api/"],
     },
     sitemap: "https://commercialconnective.com.au/sitemap.xml",
   };

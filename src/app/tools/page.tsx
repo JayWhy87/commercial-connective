@@ -51,7 +51,7 @@ export default function ToolsPage() {
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
           <h1 className="text-4xl sm:text-5xl font-bold">
-            Property <span className="text-electric-teal">Tools</span>
+            Property <span className="teal-underline">Tools</span>
           </h1>
           <p className="mt-4 text-slate-grey max-w-xl mx-auto">
             Free calculators designed for Australian commercial property
@@ -85,7 +85,7 @@ export default function ToolsPage() {
         </div>
 
         {/* Coming soon teaser */}
-        <div className="mt-12 text-center p-6 border border-dashed border-steel rounded-[--radius-card]">
+        <div className="mt-12 text-center p-6 border border-dashed border-gray-300 rounded-[--radius-card]">
           <p className="text-slate-grey text-sm">
             More tools coming soon — Fixed Rent Review, Turnover Rent, and Turnover Pro Rata calculators.
           </p>

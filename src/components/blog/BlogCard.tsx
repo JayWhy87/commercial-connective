@@ -13,7 +13,7 @@ function formatDate(dateStr: string): string {
 export function BlogCard({ post }: { post: BlogPostMeta }) {
   return (
     <Link href={`/blog/${post.slug}`} className="group block">
-      <article className="bg-deep-navy border border-steel rounded-[--radius-card] p-6 h-full transition-all duration-300 hover:-translate-y-1 hover:border-electric-teal/50 hover:shadow-lg hover:shadow-electric-teal/10">
+      <article className="bg-white border border-gray-200 rounded-[--radius-card] p-6 shadow-sm h-full transition-all duration-300 hover:-translate-y-1 hover:border-electric-teal/50 hover:shadow-lg hover:shadow-electric-teal/20">
         {/* Tags */}
         <div className="flex flex-wrap gap-2 mb-3">
           {post.tags.map((tag) => (
@@ -39,6 +39,7 @@ export function BlogCard({ post }: { post: BlogPostMeta }) {
         {/* Footer */}
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-steel/50">
           <span className="text-xs text-slate-grey">{formatDate(post.date)}</span>
+
           <span className="text-electric-teal text-sm font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
             Read
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

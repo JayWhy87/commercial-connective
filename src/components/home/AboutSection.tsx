@@ -3,13 +3,13 @@ import { Button } from "@/components/ui/Button";
 
 export function AboutSection() {
   return (
-    <SectionWrapper bg="deep-navy">
+    <SectionWrapper bg="ghost-white">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Text content */}
         <div>
-          <h2 className="text-3xl sm:text-4xl font-bold">
+          <h2 className="text-3xl sm:text-4xl font-bold text-midnight">
             Why{" "}
-            <span className="text-electric-teal">Commercial Connective</span>?
+            <span className="teal-underline">Commercial Connective</span>?
           </h2>
           <div className="mt-6 space-y-4 text-slate-grey leading-relaxed">
             <p>

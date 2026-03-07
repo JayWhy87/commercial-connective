@@ -7,9 +7,9 @@ type CardProps = {
 export function Card({ children, hover = false, className = "" }: CardProps) {
   return (
     <div
-      className={`bg-deep-navy border border-steel rounded-[--radius-card] p-6 ${
+      className={`bg-white border border-gray-200 rounded-[--radius-card] p-6 shadow-sm ${
         hover
-          ? "transition-all duration-300 hover:-translate-y-1 hover:border-electric-teal/50 hover:shadow-lg hover:shadow-electric-teal/10"
+          ? "transition-all duration-300 hover:-translate-y-1 hover:border-electric-teal/50 hover:shadow-lg hover:shadow-electric-teal/20"
           : ""
       } ${className}`}
     >

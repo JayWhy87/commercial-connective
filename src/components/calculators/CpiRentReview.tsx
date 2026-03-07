@@ -62,7 +62,7 @@ export function CpiRentReview() {
         />
 
         <div className="flex flex-col gap-1.5">
-          <label className="text-sm font-medium text-clean-white">Rent Frequency</label>
+          <label className="text-sm font-medium text-midnight">Rent Frequency</label>
           <div className="flex gap-3">
             {(["annual", "monthly"] as const).map((f) => (
               <button
@@ -72,7 +72,7 @@ export function CpiRentReview() {
                 className={`px-4 py-2 rounded-[--radius-card] text-sm font-medium transition-colors cursor-pointer ${
                   frequency === f
                     ? "bg-electric-teal text-midnight"
-                    : "bg-midnight text-clean-white border border-steel hover:border-electric-teal"
+                    : "bg-ghost-white text-midnight border border-gray-300 hover:border-electric-teal"
                 }`}
               >
                 {f.charAt(0).toUpperCase() + f.slice(1)}

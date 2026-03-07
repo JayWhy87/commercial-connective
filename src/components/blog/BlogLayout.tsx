@@ -47,19 +47,19 @@ export function BlogLayout({ post }: { post: BlogPost }) {
       </header>
 
       {/* Content */}
-      <div className="prose-custom space-y-6 text-clean-white/90 leading-relaxed text-base sm:text-lg">
+      <div className="prose-custom space-y-6 text-midnight/90 leading-relaxed text-base sm:text-lg">
         {post.content.split("\n\n").map((paragraph, i) => {
           // Handle headings
           if (paragraph.startsWith("## ")) {
             return (
-              <h2 key={i} className="text-2xl font-bold text-clean-white mt-10 mb-4">
+              <h2 key={i} className="text-2xl font-bold text-midnight mt-10 mb-4">
                 {paragraph.replace("## ", "")}
               </h2>
             );
           }
           if (paragraph.startsWith("### ")) {
             return (
-              <h3 key={i} className="text-xl font-bold text-clean-white mt-8 mb-3">
+              <h3 key={i} className="text-xl font-bold text-midnight mt-8 mb-3">
                 {paragraph.replace("### ", "")}
               </h3>
             );
@@ -78,7 +78,7 @@ export function BlogLayout({ post }: { post: BlogPost }) {
           // Regular paragraphs
           if (paragraph.trim()) {
             return (
-              <p key={i} className="text-clean-white/80">
+              <p key={i} className="text-midnight/80">
                 {paragraph}
               </p>
             );
@@ -88,7 +88,7 @@ export function BlogLayout({ post }: { post: BlogPost }) {
       </div>
 
       {/* Footer CTA */}
-      <div className="mt-16 p-6 bg-deep-navy border border-steel rounded-[--radius-card] text-center">
+      <div className="mt-16 p-6 bg-white border border-gray-200 rounded-[--radius-card] shadow-sm text-center">
         <h3 className="text-lg font-bold mb-2">Found this helpful?</h3>
         <p className="text-slate-grey text-sm mb-4">
           Try our free property calculators to put this knowledge into practice.

@@ -23,8 +23,8 @@
 }
 
 body {
-  background-color: var(--color-midnight);
-  color: var(--color-clean-white);
+  background-color: var(--color-ghost-white);
+  color: var(--color-midnight);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -34,20 +34,43 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
 }
 
+/* Brand motif — teal underline highlight (matches Logo Concept C) */
+.teal-underline {
+  position: relative;
+  display: inline;
+  white-space: nowrap;
+}
+
+.teal-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 4px;
+  background-color: var(--color-electric-teal);
+  border-radius: 2px;
+}
+
+/* Dark section — ensures all text inside is white */
+.dark-section {
+  color: var(--color-clean-white);
+}
+
 /* Scrollbar styling */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-midnight);
+  background: var(--color-ghost-white);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-steel);
+  background: var(--color-slate-grey);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-slate-grey);
+  background: var(--color-steel);
 }

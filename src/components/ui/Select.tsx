@@ -22,14 +22,14 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(
       <div className="flex flex-col gap-1.5">
         <label
           htmlFor={selectId}
-          className="text-sm font-medium text-clean-white"
+          className="text-sm font-medium text-midnight"
         >
           {label}
         </label>
         <select
           ref={ref}
           id={selectId}
-          className={`bg-ghost-white text-midnight border border-steel rounded-[--radius-card] px-4 py-3 font-[family-name:var(--font-body)] text-base transition-colors focus:outline-none focus:ring-2 focus:ring-electric-teal focus:border-transparent appearance-none cursor-pointer ${
+          className={`bg-ghost-white text-midnight border border-gray-300 rounded-[--radius-card] px-4 py-3 font-[family-name:var(--font-body)] text-base transition-colors focus:outline-none focus:ring-2 focus:ring-electric-teal focus:border-transparent appearance-none cursor-pointer ${
             error ? "border-crimson ring-1 ring-crimson" : ""
           } ${className}`}
           {...props}
