@@ -26,7 +26,7 @@ export function HeroSection() {
           <div className="inline-flex items-center gap-2 bg-electric-teal/10 border border-electric-teal/20 rounded-full px-4 py-1.5 mb-6">
             <span className="w-2 h-2 bg-electric-teal rounded-full animate-pulse" />
             <span className="text-electric-teal text-sm font-medium">
-              Free Property Tools for Australia
+              Built for Australian Commercial Property
             </span>
           </div>
 
